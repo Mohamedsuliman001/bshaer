@@ -1,0 +1,6 @@
+{
+  "name": "Air Writing Smart Blackboard",
+  "description": "A web-based interactive smart blackboard that lets you write in the air using your webcam and MediaPipe hand tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
